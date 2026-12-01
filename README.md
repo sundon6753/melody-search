@@ -11,7 +11,7 @@ Open `index.html` in a modern browser (Chrome, Safari, Firefox). No install, no 
 ## Controls
 
 - Type or tap the number keys 1-9 to play notes.
-- Tap **SHIFT** to switch to browse mode, then use the left/right arrows to move along the tape four notes at a time.
+- Tap **SHIFT** to switch to browse mode, then use the left/right arrows (or keys 4 and 6) to move along the tape four notes at a time.
 - Hold **SHIFT** while playing the hidden melody to catch it. Release cancels an unfinished catch.
 - Playing a number ends browse mode.
 - Press **M** to mute or unmute.
